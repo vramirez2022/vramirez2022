@@ -1,27 +1,54 @@
-<h1> Hi there 👋 my name is Veronica. I am a SOC & Operations: Security log analysis, threat detection, web attack vector investigation, and alert triage.
+# Hi, I'm Veronica Ramirez! 👋
 
-<!--
-**vramirez2022/vramirez2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity | IT Support | Systems Administration
 
-Here are some ideas to get you started:
+I'm an aspiring cybersecurity and IT professional with hands-on experience building technical labs and working with security monitoring, Windows Server, Active Directory, Linux, and IT service management.
 
-- 🔭 I’m currently working on creating websites.
-- 🌱 I’m currently learning how to code.
-- 👯 I’m looking to collaborate on with anyone willing to exchange ideas.
-- 🤔 I’m looking for help with ideas and coding projects.
-- 📫 You can reach me in git hub.
-- ⚡ Fun fact: I love astrology and the stars.
--->
-SKILSS
-<div> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt"html5" style="width: 100px; height: 100px;"> </div>
-<div> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt"css3" 
-style="width: 100px; height: 100px;"> </div>
-<div> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt"javascript" 
-  style="width: 100px; height: 100px;"></div>
+I enjoy learning by building, troubleshooting, documenting, and improving real-world technical environments.
 
-<p align="left"> <img src="http://www.nasa.gov/sites/default/files/thumbnails/image/potw1940a.jpg" alt="Veronica"/> </p>
+### 🔐 Technical Skills
 
-SOCIAL
-<div>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin" style="width: 100px; height: 100px;">
-</div>
+- **Cybersecurity:** Security monitoring, log analysis, threat detection, alert investigation, and network traffic analysis.
+- **SIEM & Security Tools:** Splunk, Wazuh, Wireshark, Suricata, Security Onion.
+- **Systems Administration:** Windows Server 2022, Active Directory, user and account management.
+- **IT Support:** GLPI, ticket management, incident documentation, troubleshooting, and asset inventory.
+- **Linux & Networking:** Fedora, Parrot OS, Ubuntu, SSH, TCP/IP, pfSense.
+- **Virtualization:** Hyper-V, VirtualBox, UTM.
+- **Scripting & Development:** Python, SQL, HTML, CSS.
+
+### 🚀 Featured Projects
+
+**1. GLPI Helpdesk & IT Asset Management Lab**
+
+Built a helpdesk environment using Windows Server 2022, GLPI, Active Directory, and Fedora. Configured user management, ticket workflows, and automated asset inventory.
+
+[View Project](https://github.com/vramirez2022/GLPI_Helpdesklab) | [Live Demo](https://vramirez2022.github.io/GLPI_Helpdesklab/)
+
+**2. Web Hardening & Security Project**
+
+Hands-on web security and hardening project demonstrating security configuration and defensive practices.
+
+[View Project](https://github.com/vramirez2022/Web_Hardening) | [Live Demo](https://vramirez2022.github.io/Web_Hardening/)
+
+**3. Cybersecurity Portfolio**
+
+Explore my cybersecurity projects, technical labs, and learning journey.
+
+[Visit My Portfolio](https://cybersecurity.veronica-ramirez.com/)
+
+### 🎓 Professional Development
+
+- Per Scholas — Computer Science / Cybersecurity Training
+- CompTIA Security+ — [Add certification status here]
+- Networking fundamentals and hands-on technical labs
+
+### 🌱 Currently Learning
+
+- Security Operations and SIEM investigations
+- Identity and Access Management (IAM)
+- Windows Server administration
+- Linux security and infrastructure
+
+### 📫 Connect With Me
+
+[LinkedIn](ADD-YOUR-LINKEDIN-URL) | [GitHub](https://github.com/vramirez2022) | [Portfolio](https://cybersecurity.veronica-ramirez.com/)
